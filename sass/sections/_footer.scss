@@ -1,0 +1,49 @@
+@import "variables";
+
+footer{
+    display: flex;
+    flex-direction: $direction1;
+    gap: $gap-10;
+    background-color: $footer-color;
+    width: 100%;
+    height: 250px;
+}
+
+
+
+.footer-bottom{
+    display: flex;
+    flex-direction: $direction1;
+    justify-content: space-around;
+    color: $footer-content-color;
+}
+
+.footer-bottom h2{
+    display: flex;
+    justify-content: flex-start;
+    margin-left: 145px;
+}
+
+.adress,.email,.call{
+    display: flex;
+    flex-direction: $direction;
+}
+
+.menu{
+    display: flex;
+    justify-content: space-around;
+}
+
+.footer-top{
+    display: flex;
+    justify-content: center;
+    margin-right: 1045px;
+    gap: $gap-10;
+    color:$footer-text-color;
+}
+
+footer hr{
+    background-color:$footer-text-color;
+    border: 1px solid $footer-text-color;
+}
+

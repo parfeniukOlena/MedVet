@@ -1,0 +1,22 @@
+@import "variables";
+
+header{
+    display: flex;
+    justify-content: space-around;
+}
+
+ul {
+    display: flex;
+    gap: $gap-20;
+    
+}
+
+.Logo{
+    display: flex;
+    gap: $gap-10;
+    color:$footer-text-color;
+}
+
+.Menu a{
+    color: $text-color;
+}

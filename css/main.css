@@ -1,0 +1,178 @@
+body {
+  margin: 0;
+  font-family: "Jost", sans-serif;
+}
+
+ul li {
+  list-style: none;
+}
+
+li a {
+  text-decoration: none;
+}
+
+header {
+  display: flex;
+  justify-content: space-around;
+}
+
+ul {
+  display: flex;
+  gap: 20px;
+}
+
+.Logo {
+  display: flex;
+  gap: 10px;
+  color: #6278B4;
+}
+
+.Menu a {
+  color: #3A2E2E;
+}
+
+.hero {
+  display: flex;
+  justify-content: center;
+  background-color: #DDF9FF;
+}
+
+.block1 {
+  margin-top: 50px;
+}
+
+.block1 h1 {
+  width: 560px;
+  height: 100px;
+}
+
+.block1 p {
+  width: 214px;
+}
+
+button {
+  padding: 10px 15px;
+  border-radius: 25px;
+  border: none;
+  background-color: #6278B4;
+  color: #FFFFFF;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  align-content: center;
+}
+
+.container {
+  width: 100%;
+}
+
+.container article {
+  width: 240px;
+}
+
+.container h2 {
+  text-align: center;
+}
+
+.top, .bottom {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  align-content: center;
+  gap: 50px;
+}
+
+.work {
+  display: flex;
+  justify-content: center;
+  gap: 150px;
+  background-color: #DDF9FF;
+  width: 100%;
+}
+
+.left {
+  margin-top: 50px;
+  display: flex;
+  flex-direction: column;
+}
+
+.left p {
+  width: 294px;
+}
+
+.articles {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+.specialists h2, .specialists h3 {
+  text-align: center;
+}
+
+.articles hr {
+  width: 50px;
+  height: 5px;
+  background-color: black;
+}
+
+.service hr, .specialists hr {
+  width: 200px;
+  height: 2px;
+  background-color: black;
+}
+
+footer hr {
+  width: 1050px;
+  height: 2px;
+  background-color: black;
+}
+
+footer {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background-color: #535353;
+  width: 100%;
+  height: 250px;
+}
+
+.footer-bottom {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  color: #FFFFFF;
+}
+
+.footer-bottom h2 {
+  display: flex;
+  justify-content: flex-start;
+  margin-left: 145px;
+}
+
+.adress, .email, .call {
+  display: flex;
+  flex-direction: row;
+}
+
+.menu {
+  display: flex;
+  justify-content: space-around;
+}
+
+.footer-top {
+  display: flex;
+  justify-content: center;
+  margin-right: 1045px;
+  gap: 10px;
+  color: #6278B4;
+}
+
+footer hr {
+  background-color: #6278B4;
+  border: 1px solid #6278B4;
+}

@@ -1,0 +1,79 @@
+@import "variables";
+
+
+main{
+    display: flex;
+    flex-direction: $direction1;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+}
+
+.container{
+    width: $width-100;
+    
+}
+
+.container article{
+    width: 240px;
+    
+}
+
+ .container h2{
+    text-align: center;
+}
+
+.top,.bottom{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    gap: $gap-50;
+}
+
+.work{
+    display: flex;
+    justify-content: center;
+    gap: 150px;
+    background-color: $hero-color;
+    width: $width-100;
+}
+
+.left{
+    margin-top: $margin-50;
+    display: flex;
+    flex-direction:$direction1;
+}
+
+.left p{
+    width: 294px;
+}
+
+.articles{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+
+.specialists h2, .specialists h3{
+    text-align: center;
+}
+
+.articles hr{
+    width:50px;
+    height: 5px;
+    background-color: black;
+}
+
+.service hr,.specialists hr{
+    width: 200px;
+    height: 2px;
+    background-color: black;
+}
+
+footer hr{
+    width: 1050px;
+    height: 2px;
+    background-color: black;
+}

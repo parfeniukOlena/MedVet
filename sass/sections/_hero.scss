@@ -1,0 +1,28 @@
+@import "variables";
+
+.hero{
+    display: flex;
+    justify-content: center;
+    background-color: $hero-color;
+}
+
+.block1{
+    margin-top: $margin-50;
+}
+
+.block1 h1{
+    width: 560px;
+    height: 100px;
+}
+
+.block1 p{
+    width: 214px;
+}
+
+button{
+    padding: 10px 15px;
+    border-radius: 25px;
+    border: none;
+    background-color: $footer-text-color;
+    color: $footer-content-color;
+}
